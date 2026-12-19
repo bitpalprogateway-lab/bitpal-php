@@ -59,7 +59,7 @@ $result = $bitpal->createCardInvoice([
 کلاینت PHP بدون فریم‌ورک کار می‌کند. برای جایگزینی HTTP پیش‌فرض با Symfony یا هر کلاینت سازگار با PSR-18، یک پیاده‌سازی PSR-18 و کارخانهٔ PSR-17 تزریق کنید. مثال Symfony:
 
 ```bash
-composer require symfony/http-client nyholm/psr7
+composer require symfony/http-client nyholm/psr7 psr/http-client
 ```
 
 ```php
