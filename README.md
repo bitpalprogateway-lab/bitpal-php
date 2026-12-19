@@ -38,7 +38,7 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 
 ![جریان پرداخت کارت‌به‌کارت بیت‌پل](assets/card-flow.svg)
 
-[نمودار مسیر تتر](assets/tether-flow.svg) · [نمونهٔ درخواست و پاسخ و اعلان‌ها](https://github.com/bitpalprogateway-lab/bitpal-sdk/blob/main/docs/api-examples.md)
+[نمودار تتر مستقیم](assets/tether-flow.svg) · [نمودار تومان‌به‌تتر](assets/toman-flow.svg) · [نمونهٔ درخواست و پاسخ و اعلان‌ها](https://github.com/bitpalprogateway-lab/bitpal-sdk/blob/main/docs/api-examples.md)
 
 برای تمرین بدون انتقال پول، از [شبیه‌ساز مرورگری](https://bitpal.pro/payment-simulator.html) و [شبیه‌ساز محلی](https://github.com/bitpalprogateway-lab/bitpal-sdk/tree/main/sandbox) استفاده کنید. کلاینت پیش‌فرض به API زنده وصل می‌شود؛ تست‌های این بسته با پاسخ‌های ساختگی و بدون جابه‌جایی پول اجرا می‌شوند.
 

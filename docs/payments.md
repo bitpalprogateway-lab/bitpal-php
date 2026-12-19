@@ -12,6 +12,8 @@ $bitpal = new Client((string) getenv('BITPAL_API_KEY'));
 
 ## تتر مستقیم
 
+![تتر مستقیم](../assets/tether-flow.svg)
+
 ```php
 $created = $bitpal->createTether([
     'order_id' => $orderReference,
@@ -25,6 +27,8 @@ $status = $bitpal->tetherStatus($created['payment_id']);
 
 ## تبدیل تومان به تتر
 
+![تبدیل تومان به تتر](../assets/toman-flow.svg)
+
 ```php
 $created = $bitpal->createTetherFromToman([
     'order_id' => $orderReference,
@@ -36,6 +40,8 @@ $status = $bitpal->tetherStatus($created['payment_id']);
 ```
 
 ## کارت‌به‌کارت
+
+![کارت‌به‌کارت](../assets/card-flow.svg)
 
 ```php
 $created = $bitpal->createCardInvoice([
