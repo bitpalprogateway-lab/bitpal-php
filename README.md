@@ -2,6 +2,8 @@
 
 # BitPal PHP SDK
 
+![BitPal PHP SDK: پرداخت تتر، کارت‌به‌کارت و تومان‌به‌تتر](assets/bitpal-php-banner.svg)
+
 ساخت و پیگیری فاکتور تتر، کارت‌به‌کارت و تومان‌به‌تتر در بک‌اند PHP.
 
 [مستندات بیت‌پل](https://bitpal.pro/docs) · [روش‌های پرداخت](https://bitpal.pro/how-it-works) · [هاب چندزبانهٔ SDK](https://github.com/bitpalprogateway-lab/bitpal-sdk) · [پکیج در Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-php)

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">BitPal PHP SDK</title>
+  <desc id="desc">Composer package for USDT, card-to-card and Toman-to-USDT payments, with webhooks and status checks.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#081421"/><stop offset="1" stop-color="#12363d"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#65e6c1" opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1278" height="358" rx="26" fill="url(#background)" stroke="#315158" stroke-width="2"/>
+  <rect x="16" y="16" width="1248" height="328" rx="20" fill="url(#grid)" opacity=".55"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="66" y="79" fill="#6ef2c0" font-size="18" font-weight="700" letter-spacing="3">DEVELOPER TOOLS  /  COMPOSER</text>
+    <text x="62" y="168" fill="#f3fffe" font-size="68" letter-spacing="-2" font-weight="700">BitPal PHP SDK</text>
+    <text x="66" y="216" fill="#c6e4e6" font-size="25">Three payment flows. One PHP client.</text>
+    <path d="M66 248H652" fill="none" stroke="#406369"/>
+    <text x="66" y="289" fill="#e1f6f1" font-size="21">USDT   ·   Card-to-card   ·   Toman to USDT</text>
+  </g>
+  <g stroke="#41988a" stroke-width="2" fill="none">
+    <path d="M786 99h44v42h37m-81 40h81m-81 83h44v-42h37" opacity=".8"/>
+    <path d="M1103 179h56v-41h41m-41 41v42h41" opacity=".8"/>
+    <circle cx="784" cy="99" r="6" fill="#6ef2c0"/>
+    <circle cx="784" cy="181" r="6" fill="#6ef2c0"/>
+    <circle cx="784" cy="264" r="6" fill="#6ef2c0"/>
+    <circle cx="1202" cy="138" r="6" fill="#6ef2c0"/>
+    <circle cx="1202" cy="221" r="6" fill="#6ef2c0"/>
+  </g>
+  <g>
+    <rect x="867" y="73" width="236" height="214" rx="17" fill="#0b1c28" stroke="#418579" stroke-width="2"/>
+    <path d="M867 114h236" stroke="#35575b"/>
+    <circle cx="891" cy="94" r="4" fill="#65e6c1"/>
+    <circle cx="907" cy="94" r="4" fill="#91acae"/>
+    <circle cx="923" cy="94" r="4" fill="#91acae"/>
+    <text x="985" y="191" text-anchor="middle" fill="#f3fffe" font-family="DejaVu Sans Mono,monospace" font-size="40" font-weight="700">&lt;?php</text>
+    <text x="985" y="244" text-anchor="middle" fill="#8ce8cd" font-family="DejaVu Sans,Arial,sans-serif" font-size="17">API · WEBHOOKS</text>
+  </g>
+</svg>
