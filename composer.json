@@ -1,0 +1,29 @@
+{
+  "name": "bitpalprogateway-lab/bitpal-php",
+  "description": "Official BitPal PHP SDK for USDT, Toman-to-USDT and card-to-card payments",
+  "type": "library",
+  "homepage": "https://bitpal.pro/docs",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "suggest": {
+    "psr/http-client": "PSR-18 HTTP client interface for the optional PSR transport",
+    "psr/http-factory": "PSR-17 HTTP factory interfaces for the optional PSR transport",
+    "illuminate/http": "Laravel HTTP transport for the optional Laravel integration",
+    "yiisoft/yii2-httpclient": "Yii2 HTTP transport for the optional Yii2 integration"
+  },
+  "autoload": {
+    "psr-4": {
+      "BitPal\\Framework\\": "src/Framework/",
+      "BitPal\\Sdk\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/offline.php"
+  },
+  "archive": {
+    "exclude": ["/tests", "/.gitignore"]
+  }
+}
