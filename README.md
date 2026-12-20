@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# BitPal PHP SDK
+# درگاه پرداخت ارز دیجیتال و کارت‌به‌کارت بیت‌پل
 
 ![BitPal PHP SDK: پرداخت تتر، کارت‌به‌کارت و تومان‌به‌تتر](assets/bitpal-php-banner.svg)
 
